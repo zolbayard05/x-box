@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: "Fredoka", Arial;
+}
+
+body {
+  background: #4f176d;
+  height: 100vh;
+  width: 100%;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background: #5a1e76;
+  border-radius: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-panel {
+  width: 550px;
+  height: 850px;
+  background: #2b0040;
+  border-radius: 40px;
+  padding: 70px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.scoreboard {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 70px;
+}
+
+.score-box {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-box h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #111;
+  margin-bottom: 12px;
+  font-family: "Fredoka";
+}
+
+.score-box span {
+  font-size: 40px;
+  font-weight: 500;
+  color: #000;
+}
+
+.player-x {
+  background: #55c8f3;
+}
+
+.draw {
+  background: #bfd4ea;
+}
+
+.player-o {
+  background: #e1c300;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 20px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #4a1363;
+  border-radius: 10px;
+}
+
+.container-new-game {
+  margin-top: 50px;
+  width: 400px;
+  height: 80px;
+  border-radius: 10px;
+}
+
+.new-game {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  background-color: #f4f6f5;
+  font-family: "Fredoka";
+  font-weight: 500;
+  font-size: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.new-game:hover {
+  background-color: #c5a0d7;
+  cursor: pointer;
+}
+
+.status {
+  padding-top: 50px;
+  font-size: 32px;
+  font-weight: 500;
+  color: #f4f6f5;
+  font-family: "Fredoka";
+}
+
+.blue {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  font-family: "Fredoka";
+  font-weight: 500;
+  color: #55c8f3;
+}
+
+.yellow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  font-family: "Fredoka";
+  font-weight: 500;
+  color: #e1c300;
+}
